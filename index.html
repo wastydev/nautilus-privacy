@@ -1,0 +1,404 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Nautilus — Privacy Policy</title>
+  <meta name="description" content="Privacy Policy for the Nautilus Discord bot.">
+  <style>
+    :root {
+      color-scheme: dark;
+      --bg: #0b1220;
+      --panel: #111a2e;
+      --panel-2: #16213a;
+      --text: #e6edf7;
+      --muted: #9fb0c9;
+      --accent: #38bdf8;
+      --border: #24324d;
+      --warning: #fbbf24;
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      background:
+        radial-gradient(1100px 500px at 15% -10%, rgba(56, 189, 248, 0.14), transparent 60%),
+        radial-gradient(900px 500px at 100% 0%, rgba(99, 102, 241, 0.12), transparent 55%),
+        var(--bg);
+      color: var(--text);
+      font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+      line-height: 1.7;
+    }
+
+    .wrap {
+      max-width: 920px;
+      margin: 0 auto;
+      padding: 48px 20px 80px;
+    }
+
+    header.hero {
+      padding: 28px;
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      background: linear-gradient(160deg, rgba(56, 189, 248, 0.08), rgba(17, 26, 46, 0.9));
+      box-shadow: 0 20px 60px rgba(0, 0, 0, 0.25);
+    }
+
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 6px 12px;
+      border-radius: 999px;
+      background: rgba(56, 189, 248, 0.12);
+      border: 1px solid rgba(56, 189, 248, 0.3);
+      color: var(--accent);
+      font-size: 13px;
+      font-weight: 600;
+      letter-spacing: 0.02em;
+    }
+
+    h1 {
+      margin: 16px 0 8px;
+      font-size: clamp(30px, 5vw, 44px);
+      line-height: 1.15;
+      letter-spacing: -0.02em;
+    }
+
+    .subtitle {
+      margin: 0;
+      color: var(--muted);
+      font-size: 16px;
+    }
+
+    .updated {
+      margin-top: 16px;
+      color: var(--muted);
+      font-size: 13px;
+    }
+
+    .notice {
+      margin-top: 24px;
+      padding: 14px 16px;
+      border-radius: 12px;
+      border: 1px solid rgba(251, 191, 36, 0.35);
+      background: rgba(251, 191, 36, 0.08);
+      color: #fde68a;
+      font-size: 14px;
+    }
+
+    main { margin-top: 28px; }
+
+    section {
+      margin-top: 18px;
+      padding: 22px 24px;
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      background: linear-gradient(180deg, rgba(22, 33, 58, 0.75), rgba(17, 26, 46, 0.75));
+    }
+
+    h2 {
+      margin: 0 0 12px;
+      font-size: 19px;
+      letter-spacing: -0.01em;
+    }
+
+    h3 {
+      margin: 20px 0 8px;
+      font-size: 15px;
+      color: #c7d5ea;
+    }
+
+    p, li { color: #d4deee; }
+    p { margin: 0 0 12px; }
+    p:last-child { margin-bottom: 0; }
+    ul { margin: 8px 0 12px; padding-left: 22px; }
+    li { margin: 6px 0; }
+
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+
+    code {
+      background: rgba(56, 189, 248, 0.1);
+      border: 1px solid rgba(56, 189, 248, 0.2);
+      color: #bae6fd;
+      padding: 2px 6px;
+      border-radius: 6px;
+      font-size: 0.92em;
+    }
+
+    .table-wrap { overflow-x: auto; margin-top: 10px; }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 14px;
+    }
+
+    th, td {
+      text-align: left;
+      padding: 11px 12px;
+      border-bottom: 1px solid var(--border);
+      vertical-align: top;
+    }
+
+    th {
+      color: #cfe1f7;
+      background: rgba(56, 189, 248, 0.06);
+      font-weight: 600;
+    }
+
+    tr:last-child td { border-bottom: 0; }
+
+    .yes { color: #86efac; font-weight: 600; }
+    .no { color: #fca5a5; font-weight: 600; }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 12px;
+      margin-top: 12px;
+    }
+
+    .card {
+      padding: 14px 16px;
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      background: rgba(11, 18, 32, 0.4);
+    }
+
+    .card strong { display: block; margin-bottom: 4px; }
+    .card span { color: var(--muted); font-size: 14px; }
+
+    footer {
+      margin-top: 30px;
+      padding-top: 18px;
+      border-top: 1px solid var(--border);
+      color: var(--muted);
+      font-size: 13px;
+      text-align: center;
+    }
+
+    @media (max-width: 560px) {
+      .wrap { padding-top: 28px; }
+      header.hero { padding: 22px; }
+      section { padding: 18px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header class="hero">
+      <span class="badge">Nautilus • Discord Bot</span>
+      <h1>Privacy Policy</h1>
+      <p class="subtitle">How Nautilus collects, uses, stores, and protects data.</p>
+      <p class="updated">Last updated: December 3, 2026</p>
+      <div class="notice">
+        This policy applies to the Nautilus Discord bot and its public support server.
+      </div>
+    </header>
+
+    <main>
+      <section>
+        <h2>1. Introduction</h2>
+        <p>
+          Nautilus is a Discord bot that provides fishing, economy, trading, casino minigames,
+          aquarium management, quests, achievements, leaderboards, profile cards, welcome/leave
+          messages, and a roguelite abyss adventure. This Privacy Policy explains what data the bot
+          collects, why it is collected, how it is stored, and how users can exercise their rights.
+        </p>
+        <p>
+          By using Nautilus, you agree to the collection and use of data as described in this policy.
+          If you do not agree, you should stop using the bot and remove it from your server.
+        </p>
+      </section>
+
+      <section>
+        <h2>2. Data We Collect</h2>
+        <p>Nautilus collects only the data necessary to operate its features.</p>
+
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Data</th>
+                <th>Purpose</th>
+                <th>Stored?</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Discord user ID</td>
+                <td>Identify your game profile and progress</td>
+                <td class="yes">Yes</td>
+              </tr>
+              <tr>
+                <td>Discord guild/server ID</td>
+                <td>Server settings, leaderboards, and guild-specific data</td>
+                <td class="yes">Yes</td>
+              </tr>
+              <tr>
+                <td>Game progress</td>
+                <td>Inventory, balances, levels, achievements, quests, cooldowns</td>
+                <td class="yes">Yes</td>
+              </tr>
+              <tr>
+                <td>Language preference</td>
+                <td>Display the bot in your chosen language</td>
+                <td class="yes">Yes</td>
+              </tr>
+              <tr>
+                <td>Anti-abuse / captcha status</td>
+                <td>Prevent macroing, abuse, and unauthorized access</td>
+                <td class="yes">Yes</td>
+              </tr>
+              <tr>
+                <td>Message content</td>
+                <td>Read prefix commands and process game actions</td>
+                <td class="no">No (not stored)</td>
+              </tr>
+              <tr>
+                <td>Presence / online status</td>
+                <td>Not used by Nautilus</td>
+                <td class="no">No</td>
+              </tr>
+              <tr>
+                <td>Email address, IP address, payment data</td>
+                <td>Not collected by Nautilus</td>
+                <td class="no">No</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <h3>Message content</h3>
+        <p>
+          Nautilus may read message content only to detect and process optional prefix commands such
+          as <code>n f</code>, <code>n help</code>, or <code>.stats</code>. Message content is processed
+          transiently and is <strong>not stored, logged, sold, or shared</strong>. Non-command messages
+          are ignored for command processing. The bot may award a small amount of chat EXP based only on
+          message length, without storing the content.
+        </p>
+
+        <h3>Presence data</h3>
+        <p>
+          Nautilus does not request or process Discord presence data (online status, activity, or
+          custom status).
+        </p>
+      </section>
+
+      <section>
+        <h2>3. How We Use Data</h2>
+        <ul>
+          <li>Provide and synchronize game features, progression, and inventories.</li>
+          <li>Display profiles, leaderboards, achievements, and server statistics.</li>
+          <li>Maintain server-specific settings such as prefix and language.</li>
+          <li>Prevent abuse, macroing, fraud, and unauthorized access.</li>
+          <li>Respond to support requests and data deletion requests.</li>
+        </ul>
+        <p>We do not use collected data for advertising, profiling, or sale to third parties.</p>
+      </section>
+
+      <section>
+        <h2>4. Legal Bases</h2>
+        <p>
+          Where applicable, we process data based on the necessity to provide the bot's features
+          (performance of a service), our legitimate interest in preventing abuse and maintaining
+          security, and your consent where required by law. You may withdraw consent at any time by
+          stopping use of the bot and requesting deletion of your data.
+        </p>
+      </section>
+
+      <section>
+        <h2>5. Data Storage and Security</h2>
+        <div class="grid">
+          <div class="card">
+            <strong>Database</strong>
+            <span>Private PostgreSQL database hosted by Neon (EU region).</span>
+          </div>
+          <div class="card">
+            <strong>Access</strong>
+            <span>Limited to the bot owner and authorized maintainers.</span>
+          </div>
+          <div class="card">
+            <strong>Security</strong>
+            <span>Access controls, encrypted connections, and least-privilege practices.</span>
+          </div>
+        </div>
+        <p style="margin-top: 14px;">
+          No method of transmission or storage is completely secure. We take reasonable measures to
+          protect data, but we cannot guarantee absolute security.
+        </p>
+      </section>
+
+      <section>
+        <h2>6. Data Retention</h2>
+        <p>
+          Game data is retained while you use Nautilus or while the bot remains in your server. You may
+          request deletion at any time. Some security or moderation records may be retained for a
+          limited period where necessary to prevent abuse or comply with legal obligations.
+        </p>
+      </section>
+
+      <section>
+        <h2>7. Sharing and Disclosure</h2>
+        <p>We do not sell or rent your data. Data may be shared only with:</p>
+        <ul>
+          <li><strong>Discord</strong>, as the platform that hosts the bot and processes interactions.</li>
+          <li><strong>Neon</strong>, as the database infrastructure provider.</li>
+          <li>Authorities or third parties when required by applicable law or to protect rights and safety.</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>8. Your Rights</h2>
+        <p>Depending on your jurisdiction, you may have the right to:</p>
+        <ul>
+          <li>Request access to the data we store about you.</li>
+          <li>Request correction of inaccurate data.</li>
+          <li>Request deletion of your data.</li>
+          <li>Object to or restrict certain processing.</li>
+          <li>Request a portable copy of your data.</li>
+        </ul>
+        <p>
+          To exercise these rights, contact us via the support server or email below. We may need to
+          verify your identity before processing a request.
+        </p>
+      </section>
+
+      <section>
+        <h2>9. Children</h2>
+        <p>
+          Nautilus is not directed to children under 13. Users must comply with Discord's Terms of
+          Service and the minimum age requirements in their country. If we learn that a child under
+          the applicable age has provided data, we will take reasonable steps to delete it.
+        </p>
+      </section>
+
+      <section>
+        <h2>10. Changes to This Policy</h2>
+        <p>
+          We may update this Privacy Policy from time to time. The “Last updated” date at the top of
+          this page will reflect the latest version. Material changes may be announced in the support
+          server.
+        </p>
+      </section>
+
+      <section>
+        <h2>11. Contact</h2>
+        <p>
+          For privacy questions, data access, correction, or deletion requests, contact us through:
+        </p>
+        <ul>
+          <li>Support server: <a href="https://discord.gg/PqHecDbXzE">https://discord.gg/PqHecDbXzE</a></li>
+        </ul>
+      </section>
+    </main>
+
+    <footer>
+      Nautilus is not affiliated with Discord Inc. Discord is a trademark of Discord Inc.
+    </footer>
+  </div>
+</body>
+</html>
